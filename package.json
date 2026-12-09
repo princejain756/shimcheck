@@ -1,0 +1,37 @@
+{
+  "name": "shimcheck",
+  "version": "0.1.0",
+  "description": "Zero-dependency cross-file Node.js runtime, package-manager, lockfile, CI, and Dockerfile contract checker.",
+  "type": "module",
+  "bin": {
+    "shimcheck": "./bin/shimcheck.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/shimcheck.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "ci",
+    "dockerfile",
+    "package-manager",
+    "lockfile",
+    "linter",
+    "cli",
+    "devtools"
+  ],
+  "author": "Prince Jain <princejain756@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/princejain756/shimcheck.git"
+  }
+}
